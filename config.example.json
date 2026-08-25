@@ -1,0 +1,10 @@
+{
+  "fallback_host": null,
+  "capture_cmd_shift_v": true,
+  "remote_dir": ".cache/iterm-remote-image-paste",
+  "retention_days": 7,
+  "max_image_bytes": 20971520,
+  "connect_timeout_seconds": 10,
+  "ssh_path": null,
+  "pngpaste_path": null
+}
